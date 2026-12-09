@@ -199,7 +199,7 @@ their performance, and compare the results.
 
 Visit **SDAIA Academy GitHub**.
 
-> Add the relevant SDAIA Academy GitHub URL here.
+> https://github.com/SDAIAAcademy.
 
 ## Project Summary
 
